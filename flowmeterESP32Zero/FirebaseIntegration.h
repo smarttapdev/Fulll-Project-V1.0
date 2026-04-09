@@ -12,9 +12,9 @@
 // ============================================================================
 // FIREBASE CONFIGURATION
 // ============================================================================
-#define FIREBASE_HOST "smarttap-8d007-default-rtdb.europe-west1.firebasedatabase.app"
-#define DATABASE_URL "https://smarttap-8d007-default-rtdb.europe-west1.firebasedatabase.app"
-#define API_KEY "AIzaSyC0MML7A93WEjhDANKEinwP-GYCJCWID4Y"
+#define FIREBASE_HOST ""
+#define DATABASE_URL ""
+#define API_KEY ""
 
 // Service Account Authentication (replaces anonymous auth)
 #define SERVICE_ACCOUNT_EMAIL "devices@smarttap-8d007.firebaseapp.com"
