@@ -1,0 +1,115 @@
+{
+  "deftheme": {
+    "name": "Default",
+    "properties": [
+      {
+        "nid": 1000364,
+        "strtype": "THEME_COLOR",
+        "strval": "Background1",
+        "intarray": [
+          35,
+          111,
+          136,
+          255
+        ],
+        "InheritedType": 0
+      },
+      {
+        "nid": 1000365,
+        "strtype": "THEME_COLOR",
+        "strval": "Background2",
+        "intarray": [
+          12,
+          57,
+          66,
+          255
+        ],
+        "InheritedType": 0
+      },
+      {
+        "nid": 1000366,
+        "strtype": "THEME_COLOR",
+        "strval": "Button colour",
+        "intarray": [
+          35,
+          111,
+          136,
+          255
+        ],
+        "InheritedType": 0
+      },
+      {
+        "nid": 1000367,
+        "strtype": "THEME_COLOR",
+        "strval": "Text Colour",
+        "intarray": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "InheritedType": 0
+      }
+    ]
+  },
+  "themes": [
+    {
+      "name": "ScreenBackground",
+      "properties": [
+        {
+          "nid": 1000364,
+          "flags": 2097152,
+          "strtype": "THEME_COLOR",
+          "strval": "Background1",
+          "intarray": [
+            35,
+            111,
+            136,
+            255
+          ],
+          "InheritedType": 0
+        },
+        {
+          "nid": 1000365,
+          "flags": 2097152,
+          "strtype": "THEME_COLOR",
+          "strval": "Background2",
+          "intarray": [
+            12,
+            57,
+            66,
+            255
+          ],
+          "InheritedType": 0
+        },
+        {
+          "nid": 1000366,
+          "flags": 2097152,
+          "strtype": "THEME_COLOR",
+          "strval": "Button colour",
+          "intarray": [
+            35,
+            111,
+            136,
+            255
+          ],
+          "InheritedType": 0
+        },
+        {
+          "nid": 1000367,
+          "flags": 2097152,
+          "strtype": "THEME_COLOR",
+          "strval": "Text Colour",
+          "intarray": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "InheritedType": 0
+        }
+      ]
+    }
+  ],
+  "selected_theme": "ScreenBackground"
+}
