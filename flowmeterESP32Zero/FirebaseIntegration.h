@@ -17,8 +17,8 @@
 #define API_KEY ""
 
 // Service Account Authentication (replaces anonymous auth)
-#define SERVICE_ACCOUNT_EMAIL "devices@smarttap-8d007.firebaseapp.com"
-#define SERVICE_ACCOUNT_PASSWORD "QndODnlsndSWiuSdnA72427asdASD"
+#define SERVICE_ACCOUNT_EMAIL ""
+#define SERVICE_ACCOUNT_PASSWORD ""
 
 // Token expiry (max 3600 seconds = 1 hour for UserAuth)
 #define AUTH_TOKEN_EXPIRY 3000  // 50 minutes
